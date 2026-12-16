@@ -1,7 +1,7 @@
 url: https://nbago.server.nbaapi.com/api/games?page=1&pageSize=5&sortBy=date&ascending=false
 status: up
 code: 200
-responseTime: 219
-lastUpdated: 2026-12-15T16:34:40.036Z
+responseTime: 214
+lastUpdated: 2026-12-16T10:07:33.739Z
 startTime: 2026-05-16T06:08:59.826Z
 generator: Upptime <https://github.com/upptime/upptime>
