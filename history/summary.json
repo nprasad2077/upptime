@@ -22,11 +22,11 @@
     "url": "https://api.server.nbaapi.com/swagger/index.html",
     "icon": "https://icons.duckduckgo.com/ip3/api.server.nbaapi.com.ico",
     "slug": "nba-api-net",
-    "status": "up",
+    "status": "down",
     "uptime": "99.20%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.31%",
+    "uptimeWeek": "99.90%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.20%",
     "time": 352,
     "timeDay": 320,
@@ -41,7 +41,8 @@
       "2026-06-30": 1429,
       "2026-07-15": 68,
       "2026-07-16": 122,
-      "2026-07-17": 195
+      "2026-07-17": 195,
+      "2026-12-25": 10
     }
   },
   {
@@ -49,11 +50,11 @@
     "url": "https://nbago.server.nbaapi.com/swagger/index.html",
     "icon": "https://icons.duckduckgo.com/ip3/nbago.server.nbaapi.com.ico",
     "slug": "nba-api-go",
-    "status": "up",
+    "status": "down",
     "uptime": "99.26%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.26%",
     "time": 576,
     "timeDay": 311,
@@ -67,7 +68,8 @@
       "2026-07-01": 108,
       "2026-06-30": 1429,
       "2026-07-15": 68,
-      "2026-07-16": 121
+      "2026-07-16": 121,
+      "2026-12-25": 5
     }
   },
   {
@@ -75,9 +77,9 @@
     "url": "https://nbago.server.nbaapi.com/api/games?page=1&pageSize=5&sortBy=date&ascending=false",
     "icon": "https://icons.duckduckgo.com/ip3/nbago.server.nbaapi.com.ico",
     "slug": "nba-go-api-response",
-    "status": "up",
+    "status": "down",
     "uptime": "98.07%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.07%",
@@ -96,7 +98,8 @@
       "2026-06-28": 1440,
       "2026-06-27": 621,
       "2026-07-15": 68,
-      "2026-07-16": 121
+      "2026-07-16": 121,
+      "2026-12-25": 0
     }
   },
   {
@@ -320,11 +323,11 @@
     "icon": "https://raw.githubusercontent.com/nprasad2077/upptime/master/assets/swagger.svg",
     "slug": "nba-go-api-response-hetzner",
     "status": "up",
-    "uptime": "98.10%",
+    "uptime": "98.11%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "98.10%",
+    "uptimeYear": "98.11%",
     "time": 963,
     "timeDay": 745,
     "timeWeek": 403,
