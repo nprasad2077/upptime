@@ -1,7 +1,7 @@
 url: https://nba.turbo-data.com/api/games?page=1&pageSize=5&sortBy=date&ascending=false
 status: up
 code: 200
-responseTime: 86
-lastUpdated: 2027-01-01T03:53:47.496Z
+responseTime: 687
+lastUpdated: 2027-01-02T03:28:12.205Z
 startTime: 2026-09-09T03:45:36.309Z
 generator: Upptime <https://github.com/upptime/upptime>
